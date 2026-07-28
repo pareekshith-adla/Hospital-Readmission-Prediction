@@ -11,6 +11,20 @@
 
 </p>
 
+## 📁 Repository Structure
+
+```text
+Hospital-Readmission-Prediction/
+│
+├── Hospital_Readmission_Prediction.ipynb
+├── README.md
+├── requirements.txt
+│
+├── images/
+│
+└── docs/
+    └── README.md
+```
 ---
 
 # ⭐ Project Highlights
