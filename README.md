@@ -11,6 +11,19 @@
 
 </p>
 
+
+# ⭐ Project Highlights
+
+- Developed an end-to-end machine learning pipeline to predict **30-day hospital readmissions**.
+- Analyzed **101,766 diabetic inpatient encounters** collected from **130 U.S. hospitals**.
+- Performed comprehensive exploratory data analysis and healthcare-specific feature engineering.
+- Built and compared **Logistic Regression, Random Forest, XGBoost, and Balanced XGBoost** models.
+- Applied **SHAP Explainability** to identify the most influential clinical risk factors.
+- Estimated potential hospital cost savings through business impact simulations.
+- Selected **Balanced XGBoost** as the final model for identifying high-risk patients.
+
+---
+
 ## 📁 Repository Structure
 
 ```text
@@ -25,19 +38,6 @@ Hospital-Readmission-Prediction/
 └── docs/
     └── README.md
 ```
----
-
-# ⭐ Project Highlights
-
-- Developed an end-to-end machine learning pipeline to predict **30-day hospital readmissions**.
-- Analyzed **101,766 diabetic inpatient encounters** collected from **130 U.S. hospitals**.
-- Performed comprehensive exploratory data analysis and healthcare-specific feature engineering.
-- Built and compared **Logistic Regression, Random Forest, XGBoost, and Balanced XGBoost** models.
-- Applied **SHAP Explainability** to identify the most influential clinical risk factors.
-- Estimated potential hospital cost savings through business impact simulations.
-- Selected **Balanced XGBoost** as the final model for identifying high-risk patients.
-
----
 
 # 📖 Project Overview
 
